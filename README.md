@@ -2,6 +2,10 @@
 
 Micro-app para clientes y personal de la clínica. Incluye autenticación, roles, fichas de mascotas, citas, servicios, catálogo, ventas, inventario y reportes básicos.
 
+## Portal público en GitHub Pages
+
+La carpeta `docs/` contiene una versión estática pública de la página institucional, preparada para GitHub Pages. Incluye servicios, datos de contacto, galería con carrusel y enlaces para coordinar por WhatsApp. GitHub Pages no ejecuta Laravel ni la base de datos: el login, la agenda y el panel interno requieren que el backend se despliegue en un hosting compatible.
+
 ## Requisitos
 
 - PHP 8.3 o superior con extensiones PDO MySQL, SQLite, cURL, Mbstring, OpenSSL y Fileinfo.
